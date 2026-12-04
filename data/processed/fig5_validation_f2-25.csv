@@ -1,0 +1,9 @@
+cohort,endpoint,exposure,model,n_cohort,n_exposed,events,hr,ci_lo,ci_hi,p,kind,note
+GSE136337,OS,1q+ vs 1q-,multivariable (age + ISS),424,102,182,1.35,0.98,1.86,0.068,cohort,
+GSE136337,OS,1q+ vs 1q-,univariable,426,102,183,1.4,1.01,1.92,0.041,cohort,
+GSE136337,OS,1q+ only vs neither,univariable,426,100,183,1.41,1.02,1.94,0.039,cohort,
+GSE136337,OS,del17p vs no del17p,multivariable (age + ISS),424,15,182,1.08,0.47,2.46,0.85,cohort,
+GSE136337,OS,del17p vs no del17p,univariable,426,15,183,1.08,0.48,2.43,0.86,cohort,
+GSE136337,OS,del17p only vs neither,univariable,426,13,183,1.17,0.48,2.87,0.73,cohort,
+GSE136337,OS,Double-hit adapted vs neither,not estimable,426,2,183,,,,,not_estimable,"n=2, 1 event; below Cox threshold (n>=10, events>=5)"
+GSE24080,OS,Any cyto abnormality vs none,univariable (context only),554,204,169,2.3,1.7,3.11,<0.001,context,"Not a double-hit estimate: no del17p, 1q or TP53 data"

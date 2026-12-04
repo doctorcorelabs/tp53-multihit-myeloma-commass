@@ -1,0 +1,12 @@
+gene,median_chronos,median_mut,median_wt,gdsc_drug,highlight
+MYC,-2.38,-2.34,-2.50,no GDSC drug,0
+WEE1,-2.28,-2.21,-2.42,no GDSC drug,0
+CHEK1,-1.90,-1.74,-1.95,no GDSC drug,0
+IRF4,-1.83,-1.86,-1.83,no GDSC drug,0
+HSPA5,-1.57,-1.58,-1.53,no GDSC drug,0
+RAD51,-1.55,-1.50,-1.67,no GDSC drug,0
+MCL1,-1.44,-1.47,-1.14,no GDSC drug,0
+PKMYT1,-1.40,-1.39,-1.40,no GDSC drug,0
+PSMB5,-1.40,-1.43,-1.30,bortezomib,0
+PSMD1,-1.23,-1.15,-1.39,no GDSC drug,0
+MDM2,-0.34,-0.23,-1.31,nutlin-3a,1

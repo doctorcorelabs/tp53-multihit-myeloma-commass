@@ -1,0 +1,31 @@
+# Reproducibility requirements
+# Manuskrip: TP53 Multi-Hit Versus Single-Hit and Wild-Type in Multiple Myeloma:
+# A CoMMpass Prognostic Analysis (proyek pengganti)
+# Python yang dipakai saat pengujian: 3.12.3
+# Instal di dalam virtual environment (lihat README.md), jangan di system Python.
+#
+# VERSI R1 (3 Desember 2026, Pekerja R1-28): pin di bawah ini TIDAK BERUBAH
+# dari proyek double-hit (F2-32), karena instalasi ke .venv proyek sumber
+# BERHASIL PENUH dengan pin ini dan semua angka primer proyek pengganti
+# (multi-hit HR 2,589; single-hit HR 1,308) dihitung dengan pin ini
+# (lifelines 0.30.0, pandas 2.2.2; run F2-7, 3 Des 2026 07:56 UTC).
+# Root baru memakai .venv proyek sumber lewat symlink (lihat README.md
+# seksi 4); jangan buat venv kedua kecuali symlink rusak.
+# Jangan ganti versi tanpa mencatat alasannya di README.md seksi 10.
+#
+# CATATAN PIN: system Python di mesin ini membawa pandas 2.1.4, scipy 1.11.4,
+# dan matplotlib 3.6.3 sebagai paket distro, tetapi ketiganya TIDAK punya wheel
+# untuk Python 3.12 di PyPI, sehingga pip install -r file ini GAGAL saat
+# mencoba membangun matplotlib dari source (terverifikasi 3 Desember 2026).
+# Karena itu file ini memakai versi minor yang lebih baru yang punya wheel
+# cp312: pandas 2.2.2, scipy 1.13.1, matplotlib 3.8.4. API yang dipakai
+# pipeline (DataFrame, Kaplan-Meier, Cox, plot) sama di kedua rentang versi.
+
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.8.4
+seaborn==0.13.2
+requests==2.31.0
+lifelines==0.30.0
+statsmodels==0.14.4

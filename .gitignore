@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.venv/
+data/raw/
+results/
+reproducibility/logs/
+*.log
+.DS_Store
+# Output pipeline (dihasilkan ulang oleh run-all.sh, bukan sumber beku)
+analysis/*-outputs/
+analysis/05-1q-modifier-*.csv
+analysis/05-1q-modifier-*.json
+analysis/20-1q-modifier-stratified.csv
+analysis/20-1q-modifier-stratified.json
+tables/
+figures/*.png
+figures/fig2-km-estimates.csv
+figures/fig3-input.csv
+figures/fig3-meta.json
+figures/fig4-1q-modifier.csv
+data/processed/fig5_validation.csv
+data/processed/fig5_depmap.csv
+data/processed/09-de-*.csv
+data/processed/09-de-tp53class-input.csv
+data/processed/09-de-tp53class-summary.json
+data/processed/s1_*.csv
+data/processed/singlehit_subtypes_per_patient.csv
+# Berkas eksternal besar (diunduh pengguna, bukan bagian repo)
+data/validation/*.gz
+data/validation/CRISPRGeneEffect.csv
+analysis/11-de-output/
+data/processed/s1_*.json
+figures/fig1-real-data.csv
