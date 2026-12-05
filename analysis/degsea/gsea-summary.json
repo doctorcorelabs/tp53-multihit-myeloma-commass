@@ -1,0 +1,230 @@
+{
+  "method": "gseapy 1.3.2 prerank, Hallmark v2024.1, 50 sets, permutation_num 1000, seed 42, min_size 15, max_size 500, ranking = DESeq2 Wald statistic",
+  "contrasts": {
+    "multihit_vs_wildtype": {
+      "ranked_genes": 43556,
+      "sets_tested": 50,
+      "significant_fdr_lt_0.05": 36,
+      "significant_positive": 17,
+      "significant_negative": 19,
+      "key_sets": {
+        "HALLMARK_P53_PATHWAY": {
+          "nes": -1.7476,
+          "pval": 0.0,
+          "fdr": 0.0012113682248796399,
+          "significant": true
+        },
+        "HALLMARK_E2F_TARGETS": {
+          "nes": 3.7986,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_G2M_CHECKPOINT": {
+          "nes": 3.5054,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MYC_TARGETS_V1": {
+          "nes": 3.1716,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MYC_TARGETS_V2": {
+          "nes": 2.4642,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_OXIDATIVE_PHOSPHORYLATION": {
+          "nes": 1.7999,
+          "pval": 0.0,
+          "fdr": 0.0005105818079701819,
+          "significant": true
+        },
+        "HALLMARK_DNA_REPAIR": {
+          "nes": 2.3289,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MTORC1_SIGNALING": {
+          "nes": 2.7639,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_UNFOLDED_PROTEIN_RESPONSE": {
+          "nes": 1.9683,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_APOPTOSIS": {
+          "nes": -1.7194,
+          "pval": 0.0,
+          "fdr": 0.0012424289485945023,
+          "significant": true
+        },
+        "HALLMARK_PROTEIN_SECRETION": {
+          "nes": 1.5645,
+          "pval": 0.0027100271002710027,
+          "fdr": 0.0075420227063024035,
+          "significant": true
+        }
+      }
+    },
+    "singlehit_vs_wildtype": {
+      "ranked_genes": 43556,
+      "sets_tested": 50,
+      "significant_fdr_lt_0.05": 29,
+      "significant_positive": 15,
+      "significant_negative": 14,
+      "key_sets": {
+        "HALLMARK_P53_PATHWAY": {
+          "nes": -1.643,
+          "pval": 0.0,
+          "fdr": 0.007211919480107783,
+          "significant": true
+        },
+        "HALLMARK_E2F_TARGETS": {
+          "nes": 3.5646,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_G2M_CHECKPOINT": {
+          "nes": 3.3147,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MYC_TARGETS_V1": {
+          "nes": 2.94,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MYC_TARGETS_V2": {
+          "nes": 2.5715,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_OXIDATIVE_PHOSPHORYLATION": {
+          "nes": 2.7337,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_DNA_REPAIR": {
+          "nes": 1.9556,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MTORC1_SIGNALING": {
+          "nes": 2.1517,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_UNFOLDED_PROTEIN_RESPONSE": {
+          "nes": 1.5268,
+          "pval": 0.002008032128514056,
+          "fdr": 0.011555235267075036,
+          "significant": true
+        },
+        "HALLMARK_APOPTOSIS": {
+          "nes": -1.6984,
+          "pval": 0.0,
+          "fdr": 0.00463623395149786,
+          "significant": true
+        },
+        "HALLMARK_PROTEIN_SECRETION": {
+          "nes": 1.2297,
+          "pval": 0.08823529411764706,
+          "fdr": 0.10812931213512703,
+          "significant": false
+        }
+      }
+    },
+    "multihit_vs_singlehit": {
+      "ranked_genes": 43556,
+      "sets_tested": 50,
+      "significant_fdr_lt_0.05": 23,
+      "significant_positive": 10,
+      "significant_negative": 13,
+      "key_sets": {
+        "HALLMARK_P53_PATHWAY": {
+          "nes": -1.5592,
+          "pval": 0.0014619883040935672,
+          "fdr": 0.018747494681015078,
+          "significant": true
+        },
+        "HALLMARK_E2F_TARGETS": {
+          "nes": 2.6728,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_G2M_CHECKPOINT": {
+          "nes": 2.5188,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MYC_TARGETS_V1": {
+          "nes": 2.3121,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_MYC_TARGETS_V2": {
+          "nes": 1.4745,
+          "pval": 0.02830188679245283,
+          "fdr": 0.017826854118048834,
+          "significant": true
+        },
+        "HALLMARK_OXIDATIVE_PHOSPHORYLATION": {
+          "nes": -1.2218,
+          "pval": 0.08928571428571429,
+          "fdr": 0.1654854041767797,
+          "significant": false
+        },
+        "HALLMARK_DNA_REPAIR": {
+          "nes": 1.7016,
+          "pval": 0.0,
+          "fdr": 0.00243326313392908,
+          "significant": true
+        },
+        "HALLMARK_MTORC1_SIGNALING": {
+          "nes": 2.2585,
+          "pval": 0.0,
+          "fdr": 0.0,
+          "significant": true
+        },
+        "HALLMARK_UNFOLDED_PROTEIN_RESPONSE": {
+          "nes": 1.9186,
+          "pval": 0.0,
+          "fdr": 0.0003415106152882919,
+          "significant": true
+        },
+        "HALLMARK_APOPTOSIS": {
+          "nes": -1.3438,
+          "pval": 0.028700906344410877,
+          "fdr": 0.08104180156845817,
+          "significant": false
+        },
+        "HALLMARK_PROTEIN_SECRETION": {
+          "nes": 1.2575,
+          "pval": 0.0797872340425532,
+          "fdr": 0.09301285543530408,
+          "significant": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "method": "Global Schoenfeld test, multivariate extension of lifelines 0.30.0 proportional_hazard_test (rank time transform): U = sum of demeaned rank-time weighted scaled Schoenfeld residuals; V = n_deaths * sum((g-mean(g))^2) * variance_matrix_; T = U' V^-1 U, chi-square df 3. The n_deaths factor follows lifelines _compute_scaled_schoenfeld (r* = n_deaths * raw residuals dot variance_matrix_); the diagonal of V equals the denominator of lifelines per-covariate formula. Per-covariate statistics from the same construction reproduce lifelines exactly (see cross-check).",
+  "cohort_sha256": "b520cc846643244235e2d61dde28ad158061d0f571667efbc126e75c4922830e",
+  "n_analytic": 905,
+  "n_os_events": 177,
+  "lifelines_version": "0.30.0",
+  "per_covariate": {
+    "multi_hit": {
+      "test_statistic": 0.16071967077981786,
+      "p": 0.6884947960438582
+    },
+    "single_hit": {
+      "test_statistic": 0.014811310596701807,
+      "p": 0.9031352446715155
+    },
+    "age_10y": {
+      "test_statistic": 0.36166303403340555,
+      "p": 0.5475840765780817
+    }
+  },
+  "global": {
+    "test_statistic": 0.5320117548634739,
+    "df": 3,
+    "p": 0.9118043392360597,
+    "critical_value_alpha_0.05": 7.814727903251179
+  },
+  "cross_check_max_abs_diff": 5.551115123125783e-17,
+  "u_vector": [
+    1136.8435217102344,
+    -253.52553253788994,
+    424.7158128257512
+  ],
+  "sum_demeaned_time_sq": 462088.0
+}

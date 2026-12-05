@@ -31,10 +31,23 @@ wild-type disease after age adjustment?
   1q stratified fallback (20), and Table 1 computation. The frozen
   classifier (`tp53-classify-frozen.py`, used by 04) and the Worker 11 DE
   module (`11-de-analysis.py`, used by 09) are included so the scripts
-  run without the earlier project.
+  run without the earlier project. Added 5 December 2026 (sync, see
+  `PACKAGE-README.md` section 8): S2 cumulative-VAF Cox (`12-s2-cox.py`,
+  with frozen result tables in `data/processed/s2_*`), the global
+  Schoenfeld proportional-hazards test (`global-ph-test.py`, with
+  `global-ph-test-results.json`), the Schoenfeld power statement
+  (`sim-schoenfeld-power.py`, `schoenfeld-formula-power.py`,
+  `sim-schoenfeld-power-results.json`), and the CoMMpass DE/GSEA
+  pipeline (`analysis/degsea/01-build-matrix.py`, `02-de.py`,
+  `03-gsea.py`) with the frozen primary DE and GSEA tables and the
+  three summary JSONs.
 - `figures/` - figure scripts (Figures 1-7) plus the Figure 3 input
   builder and the Figure 5 input builder inputs. Figures 4 and 5 are
-  wired into `run-all.sh` (steps 14 and 15).
+  wired into `run-all.sh` (steps 14 and 15). Figures 8 (volcano plot of
+  the CoMMpass DE results) and 9 (GSEA enrichment plot) are included as
+  scripts plus captions (`fig8-volcano.py`, `fig8-volcano-caption.md`,
+  `fig9-gsea.py`, `fig9-gsea-caption.md`); they are NOT wired into
+  `run-all.sh`. The PNG renders are not in this repository.
 - `data/cohort/` - the frozen analytic cohort
   `comm_pass_cohort.csv` (995 rows, SHA-256 pinned below) and the cohort
   flow counts (`cohort_flow.json`).
@@ -45,6 +58,8 @@ wild-type disease after age adjustment?
   cases response), frozen reference tables (F2-7 Cox tables, F2-25
   Figure 5 sources, DepMap myeloma cohort and panel results), the
   Figure 5 input builder, and the Figure 6/7 input CSVs (in `figures/`).
+  Also the frozen S2 result tables (`s2_cox_results.csv`,
+  `s2_km_summary.csv`, `s2_ph_test.csv`, `s2_summary.json`).
 - `scripts/download/` - the GDC download script used to fetch the raw
   files from the manifests.
 - `scripts/source-project/` - the prespecified interaction script
@@ -149,6 +164,18 @@ instructions when they are missing. The DepMap figure script
 needs `data/validation/CRISPRGeneEffect.csv` (DepMap Public 24Q4,
 Figshare article 27993248, 428 MB, MD5 pinned in the script). See
 `reproducibility/check_env.py` for the full list of expected inputs.
+The sync of 5 December 2026 adds scripts with the same pattern: the
+CoMMpass DE/GSEA scripts (`analysis/degsea/01-build-matrix.py`,
+`02-de.py`, `03-gsea.py`) and the Figure 9 script need the GDC RNA GEQ
+download (859 files, 3.6 GB) and the Hallmark GMT file
+(`h.all.v2024.1.Hs.symbols.gmt`), neither of which is in this
+repository; the S2 script (`analysis/12-s2-cox.py`) reads the S1
+classification table produced by step 04 (`s1_tp53_classification.csv`,
+a pipeline output, not tracked); the Schoenfeld simulation script
+(`analysis/sim-schoenfeld-power.py`) reads the cohort from the project
+workspace path. In every case the frozen result tables are included in
+this repository, so the headline numbers below verify without
+re-running those scripts.
 
 ## Expected results
 
@@ -171,6 +198,36 @@ interaction is reported only as derived point estimates without
 confidence intervals, because the prespecified interaction script could
 not run and no bootstrap was performed: RERI 11.32, AP 0.78, S 6.12.
 No synergy claim is made from these point estimates alone.
+
+S2 cumulative-VAF flag (descriptive only; it never changes the primary
+class): S2-positive 26 of 905 analytic patients (12 OS events),
+S2-negative 879 (165 events). Cox S2 flag plus age per 10 years:
+HR 2.97 (95 percent CI 1.65-5.36, p = 0.00028); univariable HR 3.02.
+Median OS S2-positive 28.58 months, S2-negative not reached;
+log-rank p = 0.00010. The S2 result supports, and does not replace,
+the primary multi-hit headline (HR 2.59).
+
+Global Schoenfeld proportional-hazards test for the primary Cox model
+(3 degrees of freedom): chi-square 0.53, p = 0.912; per-covariate
+p = 0.688 (multi-hit), 0.903 (single-hit), 0.548 (age). Schoenfeld
+power statement: power 86 percent for multi-hit vs wild-type at
+HR 2.59 (minimum detectable HR 2.41 at 80 percent power); power only
+21 percent for single-hit vs wild-type at HR 1.31 (minimum detectable
+HR 1.91), so the non-significant single-hit result does not rule out
+a moderate effect up to HR 1.9. The Schoenfeld residual test itself
+is underpowered for multi-hit (11 events), so non-rejection is not
+proof of proportional hazards and HR 2.59 is read as a time-averaged
+hazard ratio over the observed follow-up.
+
+CoMMpass differential expression and GSEA (DESeq2, N 724: 22
+multi-hit, 64 single-hit, 638 wild-type; gseapy 1.3.2 prerank,
+Hallmark v2024.1, 50 sets, seed 42): validated genes 726 multi-hit
+vs wild-type (265 up, 461 down), 385 single-hit vs wild-type
+(139 up, 246 down), 2 multi-hit vs single-hit.
+HALLMARK_P53_PATHWAY NES -1.75 / -1.64 / -1.56 across the three
+contrasts (FDR 0.001 / 0.007 / 0.019); proliferation up strongly
+(E2F targets NES +3.80 / +3.56 / +2.67; G2M checkpoint +3.51 /
++3.31 / +2.52; MYC targets V1 +3.17 / +2.94 / +2.31).
 
 ## Frozen definitions (summary)
 
@@ -199,5 +256,11 @@ Full text: `docs/definitions-freeze.md` (version 1.0).
 - No raw GDC data files are included in this repository. Only manifests,
   the derived analytic cohort, and processed per-patient classifications
   are included.
+- Sync of 5 December 2026 (see `PACKAGE-README.md` section 8): S2 Cox,
+  global Schoenfeld test, Schoenfeld power statement, CoMMpass DE/GSEA
+  primary tables, and Figure 8-9 scripts and captions were added in one
+  commit. The frozen primary numbers above (HR 2.59/1.31, RERI 11.32 /
+  AP 0.78 / S 6.12) were re-verified in staging before that commit and
+  are unchanged.
 - No patient identifiers beyond the de-identified study IDs in the
   public GDC data are included.

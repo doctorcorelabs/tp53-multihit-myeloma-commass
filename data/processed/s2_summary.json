@@ -1,0 +1,68 @@
+{
+  "cohort": "GDC MMRF-COMMPASS IA11",
+  "definition": "S2 = flag VAF kumulatif (tp53_vaf_sum) >= 0.50; deskriptif, tidak mengubah kelas primer",
+  "n_total": 995,
+  "n_analytic": 905,
+  "os_events_analytic": 177,
+  "n_s2_flag_total": 27,
+  "s2_by_primary_class_total": {
+    "multi-hit": 24,
+    "single-hit": 2,
+    "unknown": 1
+  },
+  "n_s2_flag_analytic": 26,
+  "n_s2_negative_analytic": 879,
+  "os_events_s2_positive_analytic": 12,
+  "os_events_s2_negative_analytic": 165,
+  "logrank_chi2": 15.05,
+  "logrank_p": 0.00010485365959641452,
+  "cox": [
+    {
+      "model": "multivariable",
+      "covariate": "s2_flag",
+      "coef_log_hr": 1.0901,
+      "hr": 2.974,
+      "hr_lower_95ci": 1.652,
+      "hr_upper_95ci": 5.355,
+      "se_coef": 0.3,
+      "z": 3.634,
+      "p_value": 0.00027897498254949676
+    },
+    {
+      "model": "multivariable",
+      "covariate": "age_per_10y",
+      "coef_log_hr": 0.4839,
+      "hr": 1.622,
+      "hr_lower_95ci": 1.393,
+      "hr_upper_95ci": 1.889,
+      "se_coef": 0.0777,
+      "z": 6.231,
+      "p_value": 4.633999837443545e-10
+    },
+    {
+      "model": "univariable",
+      "covariate": "s2_flag",
+      "coef_log_hr": 1.1058,
+      "hr": 3.022,
+      "hr_lower_95ci": 1.679,
+      "hr_upper_95ci": 5.437,
+      "se_coef": 0.2998,
+      "z": 3.689,
+      "p_value": 0.00022540855543650391
+    }
+  ],
+  "km": [
+    {
+      "group_s2": "S2-positif",
+      "n": 26,
+      "events": 12,
+      "median_os_months": 28.58
+    },
+    {
+      "group_s2": "S2-negatif",
+      "n": 879,
+      "events": 165,
+      "median_os_months": null
+    }
+  ]
+}

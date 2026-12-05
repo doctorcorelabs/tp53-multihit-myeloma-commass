@@ -1,0 +1,506 @@
+{
+  "venv_note": "venv python with pydeseq2 0.7.0 + statsmodels 0.14.4",
+  "contrasts": {
+    "multihit_vs_wildtype_primary": {
+      "deseq2_fdr_lt_0.05": 2224,
+      "deseq2_fdr_and_effect": 1799,
+      "welch_fdr_lt_0.05": 2770,
+      "validated": 726,
+      "validated_up": 265,
+      "validated_down": 461,
+      "validated_top10": [
+        {
+          "gene_name": "SAT2",
+          "log2FoldChange": -1.1328,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "RNF167",
+          "log2FoldChange": -0.7457,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "SPAG7",
+          "log2FoldChange": -0.9194,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "VPS53",
+          "log2FoldChange": -0.7999,
+          "padj": 0.0,
+          "welch_padj": 0.0006
+        },
+        {
+          "gene_name": "CAMTA2",
+          "log2FoldChange": -0.9043,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "DPH1",
+          "log2FoldChange": -0.8773,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "NEURL4",
+          "log2FoldChange": -0.8934,
+          "padj": 0.0,
+          "welch_padj": 0.0008
+        },
+        {
+          "gene_name": "ZBTB4",
+          "log2FoldChange": -1.0283,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "PAFAH1B1",
+          "log2FoldChange": -0.7828,
+          "padj": 0.0,
+          "welch_padj": 0.0003
+        },
+        {
+          "gene_name": "FXR2",
+          "log2FoldChange": -0.9032,
+          "padj": 0.0,
+          "welch_padj": 0.001
+        }
+      ]
+    },
+    "singlehit_vs_wildtype_primary": {
+      "deseq2_fdr_lt_0.05": 2056,
+      "deseq2_fdr_and_effect": 1222,
+      "welch_fdr_lt_0.05": 1424,
+      "validated": 385,
+      "validated_up": 139,
+      "validated_down": 246,
+      "validated_top10": [
+        {
+          "gene_name": "SAT2",
+          "log2FoldChange": -0.6854,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "DVL2",
+          "log2FoldChange": -0.5479,
+          "padj": 0.0,
+          "welch_padj": 0.0003
+        },
+        {
+          "gene_name": "SENP3",
+          "log2FoldChange": -0.5116,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ACADVL",
+          "log2FoldChange": -0.8325,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ZBTB4",
+          "log2FoldChange": -0.6202,
+          "padj": 0.0,
+          "welch_padj": 0.0002
+        },
+        {
+          "gene_name": "KIAA0753",
+          "log2FoldChange": -0.5158,
+          "padj": 0.0,
+          "welch_padj": 0.0008
+        },
+        {
+          "gene_name": "FXR2",
+          "log2FoldChange": -0.5318,
+          "padj": 0.0,
+          "welch_padj": 0.0007
+        },
+        {
+          "gene_name": "KCTD11",
+          "log2FoldChange": -0.6993,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "VAMP2",
+          "log2FoldChange": -0.5233,
+          "padj": 0.0,
+          "welch_padj": 0.0002
+        },
+        {
+          "gene_name": "DERL2",
+          "log2FoldChange": -0.5018,
+          "padj": 0.0,
+          "welch_padj": 0.0005
+        }
+      ]
+    },
+    "multihit_vs_singlehit_primary": {
+      "deseq2_fdr_lt_0.05": 370,
+      "deseq2_fdr_and_effect": 341,
+      "welch_fdr_lt_0.05": 2,
+      "validated": 2,
+      "validated_up": 0,
+      "validated_down": 2,
+      "validated_top10": [
+        {
+          "gene_name": "AC093866.1",
+          "log2FoldChange": -4.4915,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "AC097478.1",
+          "log2FoldChange": -4.8196,
+          "padj": 0.0,
+          "welch_padj": 0.0346
+        }
+      ]
+    },
+    "multihit_vs_wildtype_adj1q": {
+      "deseq2_fdr_lt_0.05": 2261,
+      "deseq2_fdr_and_effect": 1794,
+      "welch_fdr_lt_0.05": 2770,
+      "validated": 721,
+      "validated_up": 282,
+      "validated_down": 439,
+      "validated_top10": [
+        {
+          "gene_name": "SAT2",
+          "log2FoldChange": -1.1402,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "RNF167",
+          "log2FoldChange": -0.7432,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "SPAG7",
+          "log2FoldChange": -0.9182,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "VPS53",
+          "log2FoldChange": -0.8025,
+          "padj": 0.0,
+          "welch_padj": 0.0006
+        },
+        {
+          "gene_name": "CAMTA2",
+          "log2FoldChange": -0.904,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "DPH1",
+          "log2FoldChange": -0.8856,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ZBTB4",
+          "log2FoldChange": -1.0343,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "PAFAH1B1",
+          "log2FoldChange": -0.7815,
+          "padj": 0.0,
+          "welch_padj": 0.0003
+        },
+        {
+          "gene_name": "NEURL4",
+          "log2FoldChange": -0.8934,
+          "padj": 0.0,
+          "welch_padj": 0.0008
+        },
+        {
+          "gene_name": "FXR2",
+          "log2FoldChange": -0.9028,
+          "padj": 0.0,
+          "welch_padj": 0.001
+        }
+      ]
+    },
+    "singlehit_vs_wildtype_adj1q": {
+      "deseq2_fdr_lt_0.05": 2128,
+      "deseq2_fdr_and_effect": 1221,
+      "welch_fdr_lt_0.05": 1424,
+      "validated": 386,
+      "validated_up": 140,
+      "validated_down": 246,
+      "validated_top10": [
+        {
+          "gene_name": "SAT2",
+          "log2FoldChange": -0.6865,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "DVL2",
+          "log2FoldChange": -0.5456,
+          "padj": 0.0,
+          "welch_padj": 0.0003
+        },
+        {
+          "gene_name": "SENP3",
+          "log2FoldChange": -0.5111,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ZBTB4",
+          "log2FoldChange": -0.6271,
+          "padj": 0.0,
+          "welch_padj": 0.0002
+        },
+        {
+          "gene_name": "ACADVL",
+          "log2FoldChange": -0.8303,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "KCTD11",
+          "log2FoldChange": -0.7161,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "KIAA0753",
+          "log2FoldChange": -0.5116,
+          "padj": 0.0,
+          "welch_padj": 0.0008
+        },
+        {
+          "gene_name": "FXR2",
+          "log2FoldChange": -0.5304,
+          "padj": 0.0,
+          "welch_padj": 0.0007
+        },
+        {
+          "gene_name": "VAMP2",
+          "log2FoldChange": -0.5231,
+          "padj": 0.0,
+          "welch_padj": 0.0002
+        },
+        {
+          "gene_name": "NDEL1",
+          "log2FoldChange": -0.5454,
+          "padj": 0.0,
+          "welch_padj": 0.0002
+        }
+      ]
+    },
+    "multihit_vs_singlehit_adj1q": {
+      "deseq2_fdr_lt_0.05": 407,
+      "deseq2_fdr_and_effect": 375,
+      "welch_fdr_lt_0.05": 2,
+      "validated": 2,
+      "validated_up": 0,
+      "validated_down": 2,
+      "validated_top10": [
+        {
+          "gene_name": "AC093866.1",
+          "log2FoldChange": -4.4419,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "AC097478.1",
+          "log2FoldChange": -4.8722,
+          "padj": 0.0,
+          "welch_padj": 0.0346
+        }
+      ]
+    },
+    "multihit_vs_wildtype_primarybm": {
+      "deseq2_fdr_lt_0.05": 2183,
+      "deseq2_fdr_and_effect": 1743,
+      "welch_fdr_lt_0.05": 2729,
+      "validated": 713,
+      "validated_up": 267,
+      "validated_down": 446,
+      "validated_top10": [
+        {
+          "gene_name": "SAT2",
+          "log2FoldChange": -1.1334,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "RNF167",
+          "log2FoldChange": -0.7441,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "SPAG7",
+          "log2FoldChange": -0.9185,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "VPS53",
+          "log2FoldChange": -0.7985,
+          "padj": 0.0,
+          "welch_padj": 0.0006
+        },
+        {
+          "gene_name": "CAMTA2",
+          "log2FoldChange": -0.9014,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ZBTB4",
+          "log2FoldChange": -1.0295,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "DPH1",
+          "log2FoldChange": -0.8782,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "NEURL4",
+          "log2FoldChange": -0.8903,
+          "padj": 0.0,
+          "welch_padj": 0.0009
+        },
+        {
+          "gene_name": "PAFAH1B1",
+          "log2FoldChange": -0.7862,
+          "padj": 0.0,
+          "welch_padj": 0.0003
+        },
+        {
+          "gene_name": "FXR2",
+          "log2FoldChange": -0.8997,
+          "padj": 0.0,
+          "welch_padj": 0.0011
+        }
+      ]
+    },
+    "singlehit_vs_wildtype_primarybm": {
+      "deseq2_fdr_lt_0.05": 1542,
+      "deseq2_fdr_and_effect": 977,
+      "welch_fdr_lt_0.05": 1008,
+      "validated": 275,
+      "validated_up": 99,
+      "validated_down": 176,
+      "validated_top10": [
+        {
+          "gene_name": "SAT2",
+          "log2FoldChange": -0.6598,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "DVL2",
+          "log2FoldChange": -0.5236,
+          "padj": 0.0,
+          "welch_padj": 0.0013
+        },
+        {
+          "gene_name": "SENP3",
+          "log2FoldChange": -0.5039,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ACADVL",
+          "log2FoldChange": -0.7928,
+          "padj": 0.0,
+          "welch_padj": 0.0
+        },
+        {
+          "gene_name": "ZBTB4",
+          "log2FoldChange": -0.5709,
+          "padj": 0.0,
+          "welch_padj": 0.0013
+        },
+        {
+          "gene_name": "FXR2",
+          "log2FoldChange": -0.5078,
+          "padj": 0.0,
+          "welch_padj": 0.0021
+        },
+        {
+          "gene_name": "KCTD11",
+          "log2FoldChange": -0.6519,
+          "padj": 0.0,
+          "welch_padj": 0.0007
+        },
+        {
+          "gene_name": "NDEL1",
+          "log2FoldChange": -0.5311,
+          "padj": 0.0,
+          "welch_padj": 0.0008
+        },
+        {
+          "gene_name": "NXT2",
+          "log2FoldChange": 0.7864,
+          "padj": 0.0,
+          "welch_padj": 0.0436
+        },
+        {
+          "gene_name": "DQX1",
+          "log2FoldChange": -2.1537,
+          "padj": 0.0,
+          "welch_padj": 0.0105
+        }
+      ]
+    },
+    "multihit_vs_singlehit_primarybm": {
+      "deseq2_fdr_lt_0.05": 377,
+      "deseq2_fdr_and_effect": 344,
+      "welch_fdr_lt_0.05": 4,
+      "validated": 4,
+      "validated_up": 0,
+      "validated_down": 4,
+      "validated_top10": [
+        {
+          "gene_name": "AC093866.1",
+          "log2FoldChange": -4.5055,
+          "padj": 0.0,
+          "welch_padj": 0.0001
+        },
+        {
+          "gene_name": "PHLDA3",
+          "log2FoldChange": -2.0983,
+          "padj": 0.0,
+          "welch_padj": 0.0457
+        },
+        {
+          "gene_name": "AC097478.1",
+          "log2FoldChange": -4.8198,
+          "padj": 0.0,
+          "welch_padj": 0.0457
+        },
+        {
+          "gene_name": "ARMC2-AS1",
+          "log2FoldChange": -2.0427,
+          "padj": 0.0,
+          "welch_padj": 0.0457
+        }
+      ]
+    }
+  },
+  "shrunk": null,
+  "primary_bm_n": 705,
+  "lfc_shrinkage": "NOT APPLIED: pydeseq2 0.7.0 DeseqStats.lfc_shrink() raised ValueError for every contrast fit (all 3 designs x 3 contrasts); log2FoldChange_shrunk is NaN in all DE tables and all log2FC values reported here are unshrunk DESeq2 Wald estimates"
+}

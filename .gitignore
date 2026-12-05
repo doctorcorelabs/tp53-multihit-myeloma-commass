@@ -31,3 +31,11 @@ data/validation/CRISPRGeneEffect.csv
 analysis/11-de-output/
 data/processed/s1_*.json
 figures/fig1-real-data.csv
+# Intermediate DE/GSEA (CoMMpass, analysis/degsea/): counts matrix,
+# adj1q/primarybm variants, gseapy report directories, logs. Only the
+# primary tables, the 3 scripts, and the 3 summary JSONs are tracked.
+analysis/degsea/counts-matrix*
+analysis/degsea/*-adj1q.csv
+analysis/degsea/*-primarybm.csv
+analysis/degsea/gsea-*-primary/
+analysis/degsea/*.log

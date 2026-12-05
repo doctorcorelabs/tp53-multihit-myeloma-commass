@@ -4,6 +4,9 @@ Pekerja: P-B3A (paket awal) + B3a (repointing dan push).
 Tanggal paket awal: 4 Desember 2026. Repointing + push: 4 Desember 2026.
 Status: DIPUBLIKASIKAN di https://github.com/doctorcorelabs/tp53-multihit-myeloma-commass
 (lihat seksi 7 untuk catatan repointing dan verifikasi push).
+Sinkronisasi 5 Desember 2026: 26 berkas ditambahkan dalam satu commit
+(S2 Cox, uji global PH, pernyataan power Schoenfeld, tabel DE/GSEA
+primer CoMMpass, skrip + caption Figure 8 dan 9); lihat seksi 8.
 
 Folder staging (kini root repo lokal):
 `~/workspace/myeloma-tp53-class-manuscript/b3a-staging/`
@@ -23,9 +26,16 @@ Folder staging (kini root repo lokal):
   08-generate), DE per kelas TP53 (09), stratifikasi 1q fallback (20),
   Tabel 1 (table1), plus dua modul beku yang dipakai skrip itu
   (`tp53-classify-frozen.py` untuk 04, `11-de-analysis.py` untuk 09).
+  Sinkronisasi 5 Desember 2026 menambah: `12-s2-cox.py`,
+  `global-ph-test.py` + `global-ph-test-results.json`,
+  `sim-schoenfeld-power.py`, `schoenfeld-formula-power.py`,
+  `sim-schoenfeld-power-results.json`, dan direktori `degsea/`
+  (3 skrip, 3 tabel DE primer, 3 tabel GSEA primer, 3 summary JSON).
 - `figures/` (9 skrip .py + 2 CSV input) - fig1 sampai fig7,
   build_fig3_input.py, fig-depmap-mdm2-by-tp53-en.py, serta
   fig6-input.csv dan fig7-input.csv (input beku fig6/fig7).
+  Sinkronisasi 5 Desember 2026 menambah skrip + caption Figure 8
+  (volcano) dan Figure 9 (GSEA); PNG figur tidak termasuk.
 - `reproducibility/` - requirements.txt (pin versi), check_env.py,
   run-all.sh (18 langkah, termasuk build_fig3_input, fig4, build_fig5_inputs,
   dan fig5).
@@ -55,16 +65,16 @@ Folder staging (kini root repo lokal):
 - `docs/definitions-freeze.md` - definisi beku v1.0 (salinan
   analysis/11-definitions-freeze.md).
 
-Total: 54 berkas terlacak (termasuk berkas ini), 3,432,266 byte
-untuk 53 berkas selain berkas ini.
+Total: 80 berkas terlacak (termasuk berkas ini), 32,572,289 byte
+untuk 79 berkas selain berkas ini.
 
 ## 2. Inventaris lengkap (ukuran + SHA-256)
 
 | Berkas | Ukuran (byte) | SHA-256 |
 | --- | ---: | --- |
-| `.gitignore` | 890 | `b75d2e391d71c2e7da1165e0547dbd65e4d7193f2707eddcecd64ae0284361f3` |
+| `.gitignore` | 1,243 | `4600884b94fa26a61d0a5bbc4e51e94e08932f4d31f92a054c991901da3636a1` |
 | `LICENSE` | 1,077 | `b7d2821839c03129a35229371c8ef02d1287a59cf47c9c1a67af9139d6920e29` |
-| `README.md` | 9,682 | `cb9c91e7f802d6c8f292365ea09ea8f7b60096f8fc7059cb195d322463119e07` |
+| `README.md` | 13,514 | `83a33a220aa0c97776555f4979b7f57062908f2bfb77682459f56dccf683d160` |
 | `analysis/02-survival-primary.py` | 11,019 | `424ed5fdece37c72a535d09b2dfd7fb4cf6c00d82c5e07c1e53e6f384e9465a7` |
 | `analysis/03-singlehit-subtypes.py` | 9,983 | `3dd4b6fca880a1adefab6873722cbcc8922a164701981471a8f9ad0d11aa286a` |
 | `analysis/04-vaf-sensitivity.py` | 11,368 | `b5b1273ef430808bf45e83a0b8d99885d16d13c69bb8d9b753ccbf08b354bbac` |
@@ -73,7 +83,25 @@ untuk 53 berkas selain berkas ini.
 | `analysis/08-gdsc-tp53class.py` | 2,247 | `db733a7975c98a014c045099b6ef83479c15421969792ec5732a9606d1d43efd` |
 | `analysis/09-de-tp53class.py` | 16,592 | `b48ed212bf145cddcb1f25e7927d0ec5dea43d9286626bdb1834777d7ccd0b3d` |
 | `analysis/11-de-analysis.py` | 27,405 | `0c94aae2780051a1485c66325e16d25b8a357270ffc38202fc915fc38e946b71` |
+| `analysis/12-s2-cox.py` | 9,278 | `45b7f0e3771df930fc28dd695fc9ba0c6c60fbff4916f8210b3e26626ce8972c` |
 | `analysis/20-1q-modifier-stratified.py` | 5,668 | `34a72da5897c3963a67a004388a8b63de8362ee613beebdaef98028166cccee9` |
+| `analysis/degsea/01-build-matrix.py` | 11,518 | `4a9aae9c083fa5b633341bcdb9cdf019b0078d413680ebec9b5775e9104eebc0` |
+| `analysis/degsea/02-de.py` | 11,085 | `a0f9b437681d8ffa72aafbb9d48c261d510844ac29e1236722919b173f9d17e3` |
+| `analysis/degsea/03-gsea.py` | 4,863 | `570e1a0b02e8425b15283a9879b9c07aad4d8d5640585128d6a68d18a174e0c0` |
+| `analysis/degsea/build-summary.json` | 862 | `02d0d634e91702ec624154162229e3e943d42b6c0218cc5aab302f16ae4795f5` |
+| `analysis/degsea/de-multihit_vs_singlehit-primary.csv` | 9,670,203 | `3f12df7a2b285887e799c5e5c9dba29ac4ec19e97b79ad89c7f459eb925a96f2` |
+| `analysis/degsea/de-multihit_vs_wildtype-primary.csv` | 9,587,057 | `59e3da3945bc0f0ffb1d5a5e6a9e8f774fcaaef13da5474f2903ab7cf4cd33d4` |
+| `analysis/degsea/de-singlehit_vs_wildtype-primary.csv` | 9,708,448 | `06e840040605e8ab8c24b2c0f3e9874eedb9b60a4899e166517321a49fbf8abb` |
+| `analysis/degsea/de-summary.json` | 12,506 | `6564dbd57cc64e501a8c3ab43f30ea1bf1a899af78ad197b2e9f33b1741dedc3` |
+| `analysis/degsea/gsea-multihit_vs_singlehit-primary.csv` | 20,063 | `4a52210703503c394f95b18e2e38a2ea0021cf0156ed140ebefc61e1e11f607a` |
+| `analysis/degsea/gsea-multihit_vs_wildtype-primary.csv` | 20,808 | `b01e4d09d39d99229ca831a60c1aedabd7674df06c8188b539816a8adda3d1c8` |
+| `analysis/degsea/gsea-singlehit_vs_wildtype-primary.csv` | 20,720 | `d4c2ae2fe0dfae1e15ea807c6b2dd065892b28c73be14965a6eedbfa55a1a424` |
+| `analysis/degsea/gsea-summary.json` | 6,162 | `2dade57bbd780032549525678e4351324d0cfc9049f87dd3363f413d5394fcea` |
+| `analysis/global-ph-test-results.json` | 1,408 | `4cd44fdf325cce9e2eb4f2755ed3354861df9ec1f4e80e15ffe592ac9d200de5` |
+| `analysis/global-ph-test.py` | 8,664 | `f738e5ae3c5c4119586d8bb1ef5618464182b01c977b1171ad20a3c6b19be72e` |
+| `analysis/schoenfeld-formula-power.py` | 2,551 | `a01dbdb25c1254ffccd6ac4bf4128b9c90f449892090c6f660d26572135c6371` |
+| `analysis/sim-schoenfeld-power-results.json` | 1,693 | `f2f1596c3278d626128b9a416a5b1f5cf77d8bbc4217966a04faff965859b910` |
+| `analysis/sim-schoenfeld-power.py` | 7,964 | `af23353047b151b801560d0ba5ca5bafaa4aa7fd692c9f2b8c514642fc017b69` |
 | `analysis/table1-tp53class-compute.py` | 16,260 | `d29889be2e85eb1161e2f6eae45e308efea82dc9ea6cd5fbd14165966183c569` |
 | `analysis/tp53-classify-frozen.py` | 15,412 | `c059ba2a47048b693c8afba2e0719bd7edd1a0d5fa75977e783b27bedf3e9758` |
 | `data/cohort/cohort_flow.json` | 2,938 | `9ed95081d3e56956f7d7f0f7aa39e9617cda17375326950268a4b8279d7385b9` |
@@ -95,6 +123,10 @@ untuk 53 berkas selain berkas ini.
 | `data/processed/gdc_cases_clinical.json` | 1,916,571 | `d016cb41c51acb961b088cffab2fa59350650c7704c0ce075138a06d626a62b6` |
 | `data/processed/gdc_project_mmrf.json` | 1,167 | `0a8abc769cabbb131fb6455ceeb2b507a96aedaf4f37857c69b4193a8e25ff46` |
 | `data/processed/q1_classification.csv` | 161,772 | `f38e31f2ca8ef298ea5005cdc0687a36844f437f943908e7a3207c50fa137ab1` |
+| `data/processed/s2_cox_results.csv` | 328 | `ad140ca85007cac6defa350497f453d0962ad51716222ee3529bb837cfd6a094` |
+| `data/processed/s2_km_summary.csv` | 81 | `3e81fdf072d7753589c9c2f22c43af97a86e3407e1a58125470e7932ca5cb672` |
+| `data/processed/s2_ph_test.csv` | 108 | `be76a24d5606aa006be7f950b1c6b3ce1fb74064d8a5d3428c16b3509cc3484e` |
+| `data/processed/s2_summary.json` | 1,593 | `0be47d82bad1537eac00f514bb044e7427d13184a6a1d497477daac1c664fe44` |
 | `data/processed/tp53_classification.csv` | 64,642 | `599c048cd668f0165213702c4f61e8e69e52b1573b8ba04d77dc28dc5f9c0f6a` |
 | `data/processed/tp53_classify_input.csv` | 35,144 | `e2efdc939d99184d8a032b351e4c42be6ec8603f1dd48a85d6647020e12c0b79` |
 | `data/processed/tp53_mutations_per_patient.csv` | 62,300 | `6e684d9b9f25faf8fb19bea58724ba2eb0d6f566f8639341da596dde09d9771c` |
@@ -110,6 +142,10 @@ untuk 53 berkas selain berkas ini.
 | `figures/fig6.py` | 7,855 | `bbaf66acf22d2a789009667806bac5c06c47ebac434c5f1577935b7c0626c867` |
 | `figures/fig7-input.csv` | 14,386 | `2e037908e0f8a5dde1dcb65499f655df7f78251e2c46f3d15045092a88d25556` |
 | `figures/fig7.py` | 9,841 | `bb565544ae2e0fb7187cea931f50f65d55336e1b7fe7441bc3afea713b7e39d4` |
+| `figures/fig8-volcano-caption.md` | 3,028 | `70542a7cdf2ac39d956cbab5d239dbd070edade6164963279215f292500091ce` |
+| `figures/fig8-volcano.py` | 9,483 | `5fdc2d413b6640bf80dc8a978791a0f98fac1d576ba828509df1dc0b41ef630d` |
+| `figures/fig9-gsea-caption.md` | 2,858 | `5974ab84c1a91512ffa97d405aa5317da4034249d2272dc712bd709855bb996d` |
+| `figures/fig9-gsea.py` | 12,506 | `9603330d2c8b88927cc03a8589bc7035df09f5ac967af014e977e5e5af283bdc` |
 | `reproducibility/check_env.py` | 11,279 | `0602dd0c0814e07cebf75d5771331c44226b93c6c142edfb8506b84cabfa62f2` |
 | `reproducibility/requirements.txt` | 1,514 | `8a3d01de660e7e59bd486a3cc556f3d947f9b475d7be229d7adaa29e000cdef4` |
 | `reproducibility/run-all.sh` | 11,221 | `ea4644651ddde22616d73a2b95cc2582ec1165a89aa324d85ac870c8ed76d472` |
@@ -223,3 +259,40 @@ Dilakukan terhadap berkas sumber (tidak ada berkas sumber yang diubah):
 - Push via SSH (ssh://git@ssh.github.com:443, doctorcorelabs), satu
   commit awal di branch main. Verifikasi clone segar + SHA manifest
   dicatat di laporan B3a (`b3a-repo-report.md`).
+
+## 8. Sinkronisasi 5 Desember 2026
+
+- Dasar: audit read-only `~/workspace/full-manuscripts-wave/qa/b3a-repo-audit.md`
+  (5 Des 2026, sekitar 21:40 WIB). Remote HEAD saat itu masih commit awal
+  `79a0d3ab` (4 Des 2026); staging cocok persis dengan remote; yang lebih
+  baru adalah tree live proyek.
+- Satu commit di branch `main`: 26 berkas baru (25 dari tabel audit +
+  `analysis/global-ph-test-results.json`, yang direkomendasikan audit bila
+  sudah dihitung NR8-PLACE, dan sudah dihitung). Total repo: 54 menjadi
+  80 berkas terlacak, 3.432.266 menjadi 32.572.289 byte (di luar berkas ini).
+- Isi: S2 Cox + 4 tabel hasil S2; uji global PH + hasil JSON; pernyataan
+  power Schoenfeld (simulasi, rumus, hasil); pipeline DE/GSEA CoMMpass
+  (3 skrip, 3 tabel DE primer, 3 tabel GSEA primer, 3 summary JSON);
+  skrip + caption Figure 8 dan 9. PNG figur, naskah, suplemen, B3b, DSS,
+  visual abstract, build DOCX/PDF, data GEQ, matriks counts, dan varian
+  DE tidak ikut.
+- `.gitignore` diperbarui untuk intermediate degsea (`counts-matrix*`,
+  `*-adj1q.csv`, `*-primarybm.csv`, direktori `gsea-*-primary/`, `*.log`).
+- Verifikasi di staging sebelum commit (dengan .venv proyek, Python 3.12.3,
+  lifelines 0.30.0): py_compile semua skrip .py LOLOS 0 error;
+  check_env.py LOLOS 17/17; run-all.sh --check-only --real-cohort LOLOS
+  18/18 langkah ADA, kohort SHA cocok; langkah 02 dijalankan ulang:
+  multi-hit HR 2,589 (1,400-4,786, p=0,0024), single-hit HR 1,308
+  (0,833-2,054, p=0,244), cocok dengan acuan beku; global-ph-test.py
+  dijalankan ulang dan menghasilkan JSON identik dengan yang dibekukan
+  (chi2 0,532, df 3, p=0,912); schoenfeld-formula-power.py dijalankan
+  ulang dari output langkah 02: power multi-hit 86 persen, single-hit
+  21 persen, HR minimum terdeteksi 2,41/1,91; angka S2 (HR 2,974), DE
+  (726/385/2 gen tervalidasi), dan GSEA (NES P53 -1,75/-1,64/-1,56)
+  dicocokkan dari tabel staging.
+- Catatan: beberapa skrip baru masih merujuk path workspace asal untuk
+  input eksternal (12-s2-cox.py, sim-schoenfeld-power.py, degsea 01/02/03,
+  fig9-gsea.py); tabel hasil beku ikut di repo sehingga angka headline
+  terverifikasi tanpa menjalankan ulang. README mencatat batasan ini.
+- Push dan verifikasi pasca-push dicatat di laporan sinkronisasi
+  (`~/workspace/full-manuscripts-wave/qa/b3a-sync-report.md`).

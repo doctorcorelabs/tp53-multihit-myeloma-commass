@@ -1,0 +1,37 @@
+{
+  "manifest_files": 859,
+  "manifest_cases": 787,
+  "kept_cases": 787,
+  "dropped_files": 72,
+  "multi_file_cases": 58,
+  "analytic_n": 905,
+  "de_n": 724,
+  "de_by_class": {
+    "wild-type": 638,
+    "single-hit": 64,
+    "multi-hit": 22
+  },
+  "de_primary_bm": 705,
+  "de_fallback": 19,
+  "fallback_recurrent_bm": 17,
+  "fallback_peripheral_blood": 2,
+  "genes_total": 60660,
+  "genes_kept_filter": 44068,
+  "gene_id_mismatches": 0,
+  "library_size_min": 22018481,
+  "library_size_median": 59698944,
+  "library_size_max": 232392745,
+  "genes_detected_min": 21473,
+  "genes_detected_median": 30973,
+  "qc_fail_n": 0,
+  "pca_var_pc1_5": [
+    0.0887,
+    0.0613,
+    0.0511,
+    0.0367,
+    0.032
+  ],
+  "cohort_sha256": "b520cc846643244235e2d61dde28ad158061d0f571667efbc126e75c4922830e",
+  "gene_model": "GENCODE v36",
+  "counts_column": "unstranded (STAR)"
+}
